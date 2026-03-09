@@ -1,0 +1,25 @@
+# Agent orchestration
+crewai>=0.121.0
+crewai-tools>=0.38.0
+
+# MCP protocol (for mcp_server.py)
+mcp>=1.8.0
+
+# OpenAI SDK (embeddings + chat)
+openai>=1.82.0
+
+# RAG
+chromadb>=1.0.7
+pypdf>=5.4.0
+
+# MongoDB
+pymongo>=4.12.0
+
+# HTTP
+requests>=2.32.3
+
+# Env vars
+python-dotenv>=1.1.0
+
+# UI
+streamlit>=1.45.1
